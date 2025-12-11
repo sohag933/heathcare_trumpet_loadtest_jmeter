@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Start Training_100,144002,4074,200,65602,7632.00,3.598%,159.33320,27.46,66.91,176.5
+TOTAL,144002,4074,200,65602,7632.00,3.598%,159.33320,27.46,66.91,176.5

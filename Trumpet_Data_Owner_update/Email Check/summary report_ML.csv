@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request_Email_Check_10-20,2859,1020,218,1904,365.06,0.000%,9.48687,3.03,2.59,327.0
+HTTP Request_Email Check_25-50,12993,1109,219,2482,230.58,0.000%,21.61476,6.90,5.91,327.0
+HTTP Request_Email Check_50-100,44548,955,219,3493,258.17,0.000%,49.46326,15.80,13.53,327.0
+TOTAL,60400,991,218,3493,266.26,0.000%,67.06409,21.42,18.34,327.0

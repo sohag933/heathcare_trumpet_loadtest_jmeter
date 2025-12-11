@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request_Datatset_100,14173,1813,218,2766,550.55,0.000%,46.89506,44.15,53.21,964.0
+TOTAL,14173,1813,218,2766,550.55,0.000%,46.89506,44.15,53.21,964.0

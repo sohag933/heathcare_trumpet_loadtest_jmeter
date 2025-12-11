@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request_publish_dataset_100-100,1879,8312,334,12877,2120.90,0.000%,6.08656,141.76,1.82,23849.6
+HTTP Request_publish_dataset_75-75,1510,8049,342,11408,2305.29,0.000%,4.89127,111.13,1.47,23264.5
+HTTP Request_publish_dataset_50-50,1093,7606,332,10802,2608.03,0.000%,3.55492,81.93,1.07,23601.2
+TOTAL,4482,8051,332,12877,2326.31,0.000%,14.51834,334.49,4.35,23591.9

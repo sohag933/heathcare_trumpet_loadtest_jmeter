@@ -1,0 +1,3 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+HTTP Request_Study_agreement_1000,54412,5363,4831,10062,10637,11512,0,48965,0.989%,60.47464,28.66,31.11
+TOTAL,54412,5363,4831,10062,10637,11512,0,48965,0.989%,60.47464,28.66,31.11

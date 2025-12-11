@@ -1,0 +1,3 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+HTTP Request_Email_Check_500,40713,11338,9820,20766,22861,36433,225,62940,0.025%,44.18180,14.14,12.21
+TOTAL,40713,11338,9820,20766,22861,36433,225,62940,0.025%,44.18180,14.14,12.21

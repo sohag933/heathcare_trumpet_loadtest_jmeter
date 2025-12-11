@@ -1,0 +1,3 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+Start Training_500,100195,1419,1260,2881,3224,6433,198,11047,5.824%,166.60680,28.76,69.96
+TOTAL,100195,1419,1260,2881,3224,6433,198,11047,5.824%,166.60680,28.76,69.96

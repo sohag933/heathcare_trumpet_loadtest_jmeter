@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request_Study  ID_50,15743,892,607,5623,184.49,0.000%,52.34632,23.86,27.04,466.7
+TOTAL,15743,892,607,5623,184.49,0.000%,52.34632,23.86,27.04,466.7

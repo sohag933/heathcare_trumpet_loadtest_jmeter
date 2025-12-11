@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Thread Group_Login_50_40:Login,855,16775,738,75005,5411.09,0.351%,2.73689,1.40,0.74,525.6
+TOTAL,855,16775,738,75005,5411.09,0.351%,2.73689,1.40,0.74,525.6

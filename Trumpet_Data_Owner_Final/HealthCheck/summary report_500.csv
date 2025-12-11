@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Thread Group_HealthCheck_500:Health Check-500,23034,12035,2855,212962,31482.68,2.171%,28.64701,20.06,9.99,717.2
+TOTAL,23034,12035,2855,212962,31482.68,2.171%,28.64701,20.06,9.99,717.2

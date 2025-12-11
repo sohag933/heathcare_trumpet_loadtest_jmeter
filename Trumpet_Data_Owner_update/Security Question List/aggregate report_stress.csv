@@ -1,0 +1,5 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+HTTP Request__security_Question_List_75-75,9949,1990,2105,2300,2339,2623,216,2833,0.000%,32.93564,24.19,7.82
+HTTP Request__security_Question_List_100-100,7151,1933,2083,2297,2335,2612,214,2783,0.000%,23.67097,17.38,5.13
+HTTP Request_security_Question_List_50-50,7160,1932,2076,2297,2334,2627,215,3178,0.000%,23.69833,17.40,5.14
+TOTAL,24260,1956,2091,2298,2337,2621,214,3178,0.000%,80.29630,58.97,18.08

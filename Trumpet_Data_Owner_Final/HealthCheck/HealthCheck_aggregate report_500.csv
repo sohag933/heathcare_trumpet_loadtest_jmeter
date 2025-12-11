@@ -1,0 +1,3 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+Health Check,58417,3010,3269,4048,4458,4916,472,75001,0.151%,94.28393,60.14,33.20
+TOTAL,58417,3010,3269,4048,4458,4916,472,75001,0.151%,94.28393,60.14,33.20

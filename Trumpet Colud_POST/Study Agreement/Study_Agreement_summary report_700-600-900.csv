@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request_Study_agreement,5892,75946,75680,102093,647.10,0.000%,6.03909,2.70,3.13,457.0
+TOTAL,5892,75946,75680,102093,647.10,0.000%,6.03909,2.70,3.13,457.0

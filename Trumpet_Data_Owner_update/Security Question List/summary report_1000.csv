@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+HTTP Request__security_Question_List_1000,19696,21304,662,105260,17834.43,0.188%,18.71477,13.82,5.03,756.3
+TOTAL,19696,21304,662,105260,17834.43,0.188%,18.71477,13.82,5.03,756.3

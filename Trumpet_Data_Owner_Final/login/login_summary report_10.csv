@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Thread Group_Create Dataset_10_20:Login,776,3777,658,33525,1256.24,0.129%,2.55476,1.28,0.85,513.4
+TOTAL,776,3777,658,33525,1256.24,0.129%,2.55476,1.28,0.85,513.4

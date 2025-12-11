@@ -1,0 +1,5 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Thread Group-10-20:Health Check,6914,420,405,908,38.04,0.000%,23.01644,14.61,6.50,649.9
+Thread Group-25-50:Health Check,2880031,3,0,370230,707.63,99.599%,4146.25020,8818.27,4.70,2177.8
+Thread Group-50-100:Health Check,2913490,26,0,1092813,4599.60,98.842%,1655.95846,3503.18,5.42,2166.3
+TOTAL,5800435,15,0,1092813,3297.81,99.100%,2105.87280,4463.08,5.35,2170.2
